@@ -13,8 +13,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Next.js Template",
-  description: "A minimal Next.js starter template",
+  title: "TirePro - Premium Car Tires & Wheels",
+  description: "Find the perfect tires for your vehicle. Premium quality tires with expert installation and competitive pricing.",
 };
 
 export default function RootLayout({
